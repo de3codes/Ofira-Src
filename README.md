@@ -246,7 +246,7 @@ This project is licensed under the ISC License. See the [LICENSE](LICENSE) file 
 ---
 # Copy Cat
 
-> The current version of the so called NOTING BOT is still running on this source code.
+> The current version of the so called NOTING BOT & its Prime is still running on this source code.
 
 # Notice
 
